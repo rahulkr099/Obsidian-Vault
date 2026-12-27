@@ -8,17 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a9969c9dd99a676f",
+            "id": "50df57a5245b7a82",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Backend Starter Kit/Phase 7/L7.4 Understanding req, res and next.md",
-                "mode": "preview",
-                "source": false
+                "file": "Backend from First Principles/3. What is Backend, how do they work and why do we need them?.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "L7.4 Understanding req, res and next"
+              "title": "3. What is Backend, how do they work and why do we need them?"
             }
           }
         ]
@@ -200,8 +203,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a9969c9dd99a676f",
+  "active": "50df57a5245b7a82",
   "lastOpenFiles": [
+    "Backend from First Principles/Secret Key Exchange.md",
+    "Backend from First Principles/5. Understanding HTTP for back-end engineers, where it all starts.md",
+    "Backend from First Principles/4. Benefits.md",
+    "Backend from First Principles/3. What is Backend, how do they work and why do we need them?.md",
+    "Backend from First Principles/1. Roadmap for backend from First Principles.md",
+    "Backend Starter Kit/Phase 7/L7.4 Understanding req, res and next.md",
     "Backend Starter Kit/Phase 7/L7.3 LifeCycle of Middleware.md",
     "Backend Starter Kit/Phase 7/L7.2 Why does Express Need Middleware.md",
     "Backend Starter Kit/Phase 7/L7.1 - What is Middleware.md",
@@ -222,12 +231,6 @@
     "CLI/Permissions + Ownership.md",
     "CLI/(Level 2) Terminal Mastery Roadmap.md",
     "CLI/Shell variables.md",
-    "CLI/stdin, stdout, stderr in linux.md",
-    "CLI/regex in linux.md",
-    "CLI/find.md",
-    "CLI/xargs.md",
-    "CLI/command chaining.md",
-    "CLI/Redirection.md",
     "Backend Starter Kit/Phase 25",
     "Backend Starter Kit/Phase 24",
     "Backend Starter Kit/Phase 23",
