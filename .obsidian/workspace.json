@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Backend Flow/1. Todo App/4.7Restore Soft deleted Todo.md",
+                "file": "Backend Flow/1. Todo App/0.1 Project Planning.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "4.7Restore Soft deleted Todo"
+              "title": "0.1 Project Planning"
             }
           }
         ]
@@ -205,6 +205,7 @@
   },
   "active": "50df57a5245b7a82",
   "lastOpenFiles": [
+    "Backend Flow/1. Todo App/4.7Restore Soft deleted Todo.md",
     "Backend Flow/1. Todo App/4.6Soft delete Todo.md",
     "Backend Flow/1. Todo App/4.5Mark Todo as Completed.md",
     "Backend Flow/1. Todo App/4.4Update Todo.md",
@@ -230,7 +231,6 @@
     "Backend from First Principles/Secret Key Exchange.md",
     "Backend from First Principles/5. Understanding HTTP for back-end engineers, where it all starts.md",
     "Backend from First Principles/4. Benefits.md",
-    "Backend from First Principles/1. Roadmap for backend from First Principles.md",
     "Backend Starter Kit/Phase 25",
     "Backend Starter Kit/Phase 24",
     "Backend Starter Kit/Phase 23",
