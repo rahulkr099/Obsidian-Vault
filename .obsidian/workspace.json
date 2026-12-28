@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Frontend Flow/1. HTML & CSS/5. To do list App.md",
+                "file": "Backend Flow/1. Todo App/4.7Restore Soft deleted Todo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "5. To do list App"
+              "title": "4.7Restore Soft deleted Todo"
             }
           }
         ]
@@ -205,6 +205,23 @@
   },
   "active": "50df57a5245b7a82",
   "lastOpenFiles": [
+    "Backend Flow/1. Todo App/4.6Soft delete Todo.md",
+    "Backend Flow/1. Todo App/4.5Mark Todo as Completed.md",
+    "Backend Flow/1. Todo App/4.4Update Todo.md",
+    "Backend Flow/1. Todo App/4.3List Todo.md",
+    "Backend Flow/1. Todo App/4.2Get a Single Todo.md",
+    "Backend Flow/1. Todo App/4.1createTodo.md",
+    "Backend Flow/1. Todo App/4.0Todo.controller.js.md",
+    "Backend Flow/1. Todo App/3.todo.routes.js.md",
+    "Backend Flow/1. Todo App/2.server.js.md",
+    "Backend Flow/1. Todo App/1.app.js.md",
+    "Backend Flow/1. Todo App/0.Dockerfile.md",
+    "Backend Flow/1. Todo App/0.2 Contract Driven API.md",
+    "Backend Flow/1. Todo App/0.1 Project Planning.md",
+    "Backend Flow/0. Mock Interview/6. Wallet System.md",
+    "Backend Flow/0. Mock Interview/4. JWT Authentication System.md",
+    "Backend Flow/0. Mock Interview/2. Shopping Cart Backend.md",
+    "Frontend Flow/1. HTML & CSS/5. To do list App.md",
     "Frontend Flow/1. HTML & CSS/4. Image Carousel.md",
     "Frontend Flow/1. HTML & CSS/3. JS Calculator.md",
     "Frontend Flow/0. Mock Interview/Round 2 - Accordion.md",
@@ -214,23 +231,6 @@
     "Backend from First Principles/5. Understanding HTTP for back-end engineers, where it all starts.md",
     "Backend from First Principles/4. Benefits.md",
     "Backend from First Principles/1. Roadmap for backend from First Principles.md",
-    "Backend Starter Kit/Phase 7/L7.4 Understanding req, res and next.md",
-    "Backend Starter Kit/Phase 7/L7.3 LifeCycle of Middleware.md",
-    "Backend Starter Kit/Phase 7/L7.2 Why does Express Need Middleware.md",
-    "Backend Starter Kit/Phase 7/L7.1 - What is Middleware.md",
-    "Backend Starter Kit/Phase 7/0. Roadmap.md",
-    "Backend Starter Kit/Phase 1 to End.md",
-    "Backend Starter Kit/Phase 7 Onwards....md",
-    "CLI/😃Vim.md",
-    "CLI/(Level 1) Terminal Mastery Roadmap.md",
-    "AI/Master Agentic AI/Building AI Agent from Scratch.md",
-    "AI/Become AI Ready/Ch1 - Intro to AI.md",
-    "CLI/awk.md",
-    "CLI/cat.md",
-    "CLI/wc.md",
-    "CLI/What is Leader?.md",
-    "CLI/Shell expansion.md",
-    "CLI/Untitled.md",
     "Backend Starter Kit/Phase 25",
     "Backend Starter Kit/Phase 24",
     "Backend Starter Kit/Phase 23",
