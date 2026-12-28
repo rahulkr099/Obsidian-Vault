@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Backend from First Principles/3. What is Backend, how do they work and why do we need them?.md",
+                "file": "Frontend Flow/1. HTML & CSS/3. JS Calculator.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "3. What is Backend, how do they work and why do we need them?"
+              "title": "3. JS Calculator"
             }
           }
         ]
@@ -205,10 +205,13 @@
   },
   "active": "50df57a5245b7a82",
   "lastOpenFiles": [
+    "Frontend Flow/0. Mock Interview/Round 2 - Accordion.md",
+    "Frontend Flow/0. Mock Interview/Round 1 - Tabs.md",
+    "Frontend Flow/1. HTML & CSS/3. JS Calculator.md",
+    "Backend from First Principles/3. What is Backend, how do they work and why do we need them?.md",
     "Backend from First Principles/Secret Key Exchange.md",
     "Backend from First Principles/5. Understanding HTTP for back-end engineers, where it all starts.md",
     "Backend from First Principles/4. Benefits.md",
-    "Backend from First Principles/3. What is Backend, how do they work and why do we need them?.md",
     "Backend from First Principles/1. Roadmap for backend from First Principles.md",
     "Backend Starter Kit/Phase 7/L7.4 Understanding req, res and next.md",
     "Backend Starter Kit/Phase 7/L7.3 LifeCycle of Middleware.md",
@@ -228,9 +231,6 @@
     "CLI/Shell expansion.md",
     "CLI/Untitled.md",
     "CLI/Metacharacters in linux.md",
-    "CLI/Permissions + Ownership.md",
-    "CLI/(Level 2) Terminal Mastery Roadmap.md",
-    "CLI/Shell variables.md",
     "Backend Starter Kit/Phase 25",
     "Backend Starter Kit/Phase 24",
     "Backend Starter Kit/Phase 23",
