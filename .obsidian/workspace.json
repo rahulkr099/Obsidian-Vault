@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Backend Flow/1. Todo App/0.1 Project Planning.md",
+                "file": "Backend Flow/1. Todo App/3.todo.routes.js.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "0.1 Project Planning"
+              "title": "3.todo.routes.js"
             }
           }
         ]
@@ -205,6 +205,11 @@
   },
   "active": "50df57a5245b7a82",
   "lastOpenFiles": [
+    "Backend Flow/1. Todo App/2.server.js.md",
+    "Backend Flow/1. Todo App/1.app.js.md",
+    "Backend Flow/1. Todo App/0.Dockerfile.md",
+    "Backend Flow/1. Todo App/0.2 Contract Driven API.md",
+    "Backend Flow/1. Todo App/0.1 Project Planning.md",
     "Backend Flow/1. Todo App/4.7Restore Soft deleted Todo.md",
     "Backend Flow/1. Todo App/4.6Soft delete Todo.md",
     "Backend Flow/1. Todo App/4.5Mark Todo as Completed.md",
@@ -214,11 +219,6 @@
     "Backend Flow/1. Todo App/4.1createTodo.md",
     "Backend Flow/1. Todo App/4.0Todo.controller.js.md",
     "Backend Flow/1. Todo App/3.todo.routes.js.md",
-    "Backend Flow/1. Todo App/2.server.js.md",
-    "Backend Flow/1. Todo App/1.app.js.md",
-    "Backend Flow/1. Todo App/0.Dockerfile.md",
-    "Backend Flow/1. Todo App/0.2 Contract Driven API.md",
-    "Backend Flow/1. Todo App/0.1 Project Planning.md",
     "Backend Flow/0. Mock Interview/6. Wallet System.md",
     "Backend Flow/0. Mock Interview/4. JWT Authentication System.md",
     "Backend Flow/0. Mock Interview/2. Shopping Cart Backend.md",
