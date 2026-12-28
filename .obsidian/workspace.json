@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Frontend Flow/1. HTML & CSS/3. JS Calculator.md",
+                "file": "Frontend Flow/1. HTML & CSS/5. To do list App.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "3. JS Calculator"
+              "title": "5. To do list App"
             }
           }
         ]
@@ -205,9 +205,10 @@
   },
   "active": "50df57a5245b7a82",
   "lastOpenFiles": [
+    "Frontend Flow/1. HTML & CSS/4. Image Carousel.md",
+    "Frontend Flow/1. HTML & CSS/3. JS Calculator.md",
     "Frontend Flow/0. Mock Interview/Round 2 - Accordion.md",
     "Frontend Flow/0. Mock Interview/Round 1 - Tabs.md",
-    "Frontend Flow/1. HTML & CSS/3. JS Calculator.md",
     "Backend from First Principles/3. What is Backend, how do they work and why do we need them?.md",
     "Backend from First Principles/Secret Key Exchange.md",
     "Backend from First Principles/5. Understanding HTTP for back-end engineers, where it all starts.md",
@@ -230,7 +231,6 @@
     "CLI/What is Leader?.md",
     "CLI/Shell expansion.md",
     "CLI/Untitled.md",
-    "CLI/Metacharacters in linux.md",
     "Backend Starter Kit/Phase 25",
     "Backend Starter Kit/Phase 24",
     "Backend Starter Kit/Phase 23",
