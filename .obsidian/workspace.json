@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Backend Flow/1. Todo App/2.server.js.md",
+                "file": "Backend Flow/1. Todo App/3.todo.routes.js.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2.server.js"
+              "title": "3.todo.routes.js"
             }
           }
         ]
@@ -86,8 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 213.5,
-    "collapsed": true
+    "width": 213.5
   },
   "right": {
     "id": "a7bdd2e1edbc23b1",
@@ -206,9 +205,9 @@
   },
   "active": "50df57a5245b7a82",
   "lastOpenFiles": [
+    "Backend Flow/1. Todo App/2.server.js.md",
     "Backend Flow/1. Todo App/1.app.js.md",
     "Backend Flow/1. Todo App/0.Dockerfile.md",
-    "Backend Flow/1. Todo App/2.server.js.md",
     "Backend Flow/1. Todo App/3.todo.routes.js.md",
     "Backend Flow/1. Todo App/0.2 Contract Driven API.md",
     "Backend Flow/1. Todo App/0.1 Project Planning.md",
