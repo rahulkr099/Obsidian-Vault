@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Backend Flow/1. Todo App/3.todo.routes.js.md",
+                "file": "Backend Engineering Journey/2. Data Modelling/M1 - Understanding the problem.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "3.todo.routes.js"
+              "title": "M1 - Understanding the problem"
             }
           }
         ]
@@ -205,10 +205,13 @@
   },
   "active": "50df57a5245b7a82",
   "lastOpenFiles": [
+    "Backend Engineering Journey/2. Data Modelling/M3 - Discover the Entities.md",
+    "Backend Engineering Journey/2. Data Modelling/M2 - Find the Queries.md",
+    "Backend Engineering Journey/2. Data Modelling/M1 - Understanding the problem.md",
+    "Backend Flow/1. Todo App/3.todo.routes.js.md",
     "Backend Flow/1. Todo App/2.server.js.md",
     "Backend Flow/1. Todo App/1.app.js.md",
     "Backend Flow/1. Todo App/0.Dockerfile.md",
-    "Backend Flow/1. Todo App/3.todo.routes.js.md",
     "Backend Flow/1. Todo App/0.2 Contract Driven API.md",
     "Backend Flow/1. Todo App/0.1 Project Planning.md",
     "Backend Flow/1. Todo App/4.7Restore Soft deleted Todo.md",
@@ -228,9 +231,6 @@
     "Frontend Flow/0. Mock Interview/Round 2 - Accordion.md",
     "Frontend Flow/0. Mock Interview/Round 1 - Tabs.md",
     "Backend from First Principles/3. What is Backend, how do they work and why do we need them?.md",
-    "Backend from First Principles/Secret Key Exchange.md",
-    "Backend from First Principles/5. Understanding HTTP for back-end engineers, where it all starts.md",
-    "Backend from First Principles/4. Benefits.md",
     "Backend Starter Kit/Phase 25",
     "Backend Starter Kit/Phase 24",
     "Backend Starter Kit/Phase 23",
